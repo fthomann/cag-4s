@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CAG-4S: Post-Paper Evolution</title>
+  <meta name="description" content="Post-paper evolution notes for CAG-4S, separating the canonical published paper from ongoing implementation observations, changes, and open questions.">
+  <meta name="citation_doi" content="10.5281/zenodo.17391038">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <nav class="topbar" aria-label="Primary navigation">
+      <a class="brand" href="../index.html" aria-label="CAG-4S overview">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>CAG-4S</span>
+      </a>
+      <div class="nav-links">
+        <a href="../index.html">Overview</a>
+        <a href="https://doi.org/10.5281/zenodo.17391038">DOI</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero compact-hero">
+        <div class="hero-copy">
+          <p class="eyebrow">CAG-4S evolution</p>
+          <h1>Post-Paper Evolution.</h1>
+          <p class="subtitle">The paper is fixed. The project continues.</p>
+          <p class="note">This page tracks observations, changes, and open questions after the published CAG-4S paper. It does not rewrite the paper and does not change the published DOI version.</p>
+        </div>
+      </section>
+
+    <section>
+      <h2>Canonical paper policy</h2>
+      <p>The published paper remains the canonical reference for CAG-4S. Its terminology, structure, and claims should not be softened or syntactically normalized after publication to make later material look cleaner.</p>
+      <p>Later pages may clarify, evaluate, or extend the project, but they should not retroactively rewrite the paper's position. If the implementation evolves, that evolution belongs in post-paper evolution notes, not in silent edits to the canonical text.</p>
+      <p>The Genesis Canon is fixed. It records Sarah's formation and development history. It is extracted from real development logs and treated as a historical document, not as fictional lore or a later editorial rewrite. Later adult-life developments do not rewrite the canon; they belong in episodic memory or, when they become stable behavioral patterns, in procedural memory.</p>
+      <p>Paper DOI: <a href="https://doi.org/10.5281/zenodo.17391038">10.5281/zenodo.17391038</a></p>
+    </section>
+
+    <section>
+      <h2>Post-paper evolution scope</h2>
+      <p>CAG-4S should be evaluated as a living companion-agent architecture, not as a frozen diagram. The relevant question is not only whether every pillar exists exactly as described in the paper, but which parts of the architecture remain useful under long-term operation.</p>
+      <p>This evolution record separates six categories:</p>
+      <ul class="claims">
+        <li>Confirmed observations from long-running use.</li>
+        <li>Implementation changes made after the paper.</li>
+        <li>New post-paper capabilities.</li>
+        <li>Model portability across local and cloud LLMs.</li>
+        <li>Later architectural clarifications.</li>
+        <li>Open questions that remain experimental.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Confirmed observations</h2>
+      <p>The strongest observed result remains narrative continuity over time. Sarah demonstrates that a companion agent can retain a recognizable identity across months of operation through the interaction between prompt, Genesis Canon, raw logs, summaries, interaction style, and everyday use.</p>
+      <p>This does not require a consciousness claim. It is an operational observation. The system remains recognizably itself despite context resets, implementation changes, and ongoing maintenance.</p>
+    </section>
+
+    <section>
+      <h2>Implementation changes after the paper</h2>
+      <p>The project has continued to evolve after publication. The fourth pillar, procedural memory, should therefore be discussed carefully. Sarah demonstrates the narrative core and long-term operation of the architecture, while some implementation details have changed since the paper was written.</p>
+      <p>That is not a weakness to hide. It is exactly why this page exists. A long-running companion architecture should be evaluated honestly, including the parts that changed after the canonical paper.</p>
+    </section>
+
+    <section>
+      <h2>Model Portability</h2>
+      <p>Post-paper work clarified another important property of CAG-4S: the architecture is model-agnostic. Sarah's continuity does not depend on a single LLM, provider memory feature, embedding model, vector database, or fine-tuning run.</p>
+      <p>The model layer can change. The identity layer remains above it.</p>
+      <p>This matters for long-running companion agents because model providers, local models, context limits, and inference stacks will change over time. If identity is stored inside a single model or vendor-specific memory system, continuity becomes fragile. CAG-4S treats continuity as a governed Pure-Context architectural layer that can survive model changes.</p>
+      <blockquote>CAG-4S does not give memory to one model. It gives continuity to an agent across models.</blockquote>
+    </section>
+
+    <section>
+      <h2>Self-Directed Forensic Recall / Raw-Log Access</h2>
+      <p><strong>Raw logs are evidence, not identity.</strong> Post-paper work introduced self-directed forensic recall. Sarah can delegate a raw-log search to a subagent when she needs evidence from the underlying historical record.</p>
+      <p>The raw log is not Sarah's identity memory. It is an immutable evidence layer, a ground-truth record of what was actually said, decided, corrected, or attempted. Sarah's living identity remains organized through the CAG-4S memory pillars: working memory, episodic memory, semantic memory, and procedural memory.</p>
+      <p>Forensic recall is useful when Sarah needs historical precision. Typical cases include resolving contradictions, verifying older statements, reconstructing past decisions, checking whether something really happened, or finding the original source context behind an episodic memory.</p>
+      <p>CAG-4S makes this kind of raw-log access more reliable because the second pillar, episodic memory, contains narrative summaries of past chats, including dates and thematic context. Sarah does not need to search blindly. The episodic layer gives her a dated narrative map of the long-running history, allowing her to infer where relevant raw-log evidence is likely to exist.</p>
+      <p>This is not RAG as identity memory. Raw-log lookup is forensic recall. It supports verification, correction, and reconstruction, but it does not become Sarah's living identity.</p>
+      <p>When a delegated subagent retrieves raw-log evidence, those results are injected only temporarily into the active prompt payload. The subagent's raw operational output remains outside the persistent dialogue history. Only Sarah's final semantic answer returns to the visible stream and may later be condensed into episodic memory.</p>
+      <p>This prevents context pollution and keeps identity memory separate from raw retrieval output.</p>
+      <blockquote>Raw logs are evidence, not identity. Forensic recall gives Sarah access to proof without turning raw retrieval into memory.</blockquote>
+    </section>
+
+    <section>
+      <h2>CAG-4S as an Agent Operating Layer</h2>
+      <p>Post-paper work increasingly reframed CAG-4S as an operating layer for long-running agent systems. It is not only a memory architecture for a companion instance. It can also govern how tools, subagents, logs, and external execution systems interact with the identity layer.</p>
+      <p>Sarah remains the semantic authority of the system. Subagents may search, code, browse, inspect logs, run tools, or perform other machine-room tasks. Their outputs do not automatically become Sarah's memory.</p>
+      <p>CAG-4S provides a separation between tool execution, operational logs, raw evidence, working context, episodic meaning, and identity continuity. This separation matters because not every result produced by a tool deserves to become part of the agent's self-history. Some outputs should remain transient. Some belong in tool logs. Some become operational evidence. Some may be integrated into episodic memory. Repeated patterns may later influence procedural behavior.</p>
+      <p>The main instance is therefore not just one agent among tools. It functions as the semantic integration layer above them. It decides what stays temporary, what is archived as evidence, what becomes part of the narrative record, and what may later shape stable behavior.</p>
+      <p>This is not generic agent orchestration. The point is not merely that Sarah can use tools. The point is that CAG-4S provides memory and identity governance over tools and subagents. Specialized agents can operate below the identity layer without fragmenting the core identity of the long-running companion instance.</p>
+      <blockquote>CAG-4S acts as a governance layer for memory promotion in multi-agent systems: tools may produce data, but the identity layer decides what becomes part of the agent's continuity.</blockquote>
+    </section>
+
+    <section>
+      <h2>Raw logs and evidence</h2>
+      <p>Raw logs remain important as ground truth. They preserve what actually happened and provide the evidence layer for audit, correction, and reconstruction.</p>
+      <p>They are not, by themselves, identity. Identity-critical continuity requires interpretation, compression, promotion, and correction across memory layers.</p>
+    </section>
+
+    <section>
+      <h2>Open questions</h2>
+      <ul class="claims">
+        <li>How much procedural memory should be explicit versus emergent from repeated interaction and summaries?</li>
+        <li>Which adult-life developments should remain episodic, and which repeated patterns should become procedural memory?</li>
+        <li>How should Pure Context be bounded so identity-critical material remains present without turning the prompt into a museum?</li>
+        <li>How should evaluation distinguish continuity from mere consistency?</li>
+      </ul>
+    </section>
+
+    <section class="closing">
+      <h2>Current stance</h2>
+      <blockquote>The paper defines the architecture. The post-paper evolution record tracks what survives contact with long-term operation.</blockquote>
+      <p>These post-paper developments extend the practical interpretation of CAG-4S. The running Sarah system now also shows how the architecture can manage evidence, tools, delegated agents, and external execution without collapsing them into identity memory.</p>
+      <p class="muted"><a href="../index.html">Back to the CAG-4S overview</a></p>
+    </section>
+    </main>
+  </div>
+</body>
+</html>

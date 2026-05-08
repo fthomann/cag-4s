@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CAG-4S - Memory Is Not Recall</title>
+  <meta name="description" content="CAG-4S is a model-agnostic Pure-Context memory governance architecture for long-running companion agents. It treats identity as organized continuity, not retrieval-first memory.">
+  <meta name="citation_doi" content="10.5281/zenodo.17391038">
+  <meta property="og:title" content="CAG-4S - Memory Is Not Recall">
+  <meta property="og:description" content="Model-agnostic Pure-Context memory governance for long-running companion agents.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="CAG-4S home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>CAG-4S</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#architecture">Architecture</a>
+        <a href="#comparison">RAG vs CAG-4S</a>
+        <a href="#canon">Genesis Canon</a>
+        <a href="./post-paper-evolution/index.html">Post-Paper Evolution</a>
+        <a href="#paper">Paper</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero section-panel">
+        <div class="hero-copy">
+          <p class="eyebrow">Companion-agent memory architecture</p>
+          <h1>CAG-4S</h1>
+          <p class="hero-title">Memory is not recall.</p>
+          <p class="hero-thesis">Without memory, no learning. Without learning, no lasting intelligence.</p>
+          <p class="hero-subtitle">The model can change. The identity layer remains.</p>
+          <p class="hero-subtitle">A model-agnostic Pure-Context memory governance architecture for long-running companion agents, built around working memory, episodic memory, semantic grounding, and procedural behavior.</p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button primary" href="https://doi.org/10.5281/zenodo.17391038">Read the paper</a>
+            <a class="button secondary" href="#architecture">Explore the architecture</a>
+          </div>
+          <p class="disclaimer">Experimental memory architecture for LLM agents. Retrieval can support evidence lookup, but CAG-4S keeps identity-critical memory inside governed Pure Context.</p>
+        </div>
+
+        <div class="hero-visual hero-image-wrap" aria-label="Four memory pillars diagram">
+          <img class="hero-architecture-image" src="assets/cag4s-architecture.png" alt="CAG-4S four-layer memory architecture with a central continuity beam">
+          <div class="pillar-labels image-labels" aria-label="Four CAG-4S memory pillars">
+            <div class="memory-label blue">
+              <span class="icon">01</span>
+              <div>
+                <strong>Working Memory</strong>
+                <p>Active dialogue and immediate context.</p>
+              </div>
+            </div>
+            <div class="memory-label cyan">
+              <span class="icon">02</span>
+              <div>
+                <strong>Episodic Memory</strong>
+                <p>Narrative compression of past sessions.</p>
+              </div>
+            </div>
+            <div class="memory-label purple">
+              <span class="icon">03</span>
+              <div>
+                <strong>Semantic Memory</strong>
+                <p>Stable self-model anchored by the Genesis Canon.</p>
+              </div>
+            </div>
+            <div class="memory-label indigo">
+              <span class="icon">04</span>
+              <div>
+                <strong>Procedural Memory</strong>
+                <p>Learned patterns of action and response.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="statement">
+        <p>Retrieval finds fragments. CAG-4S governs continuity.</p>
+      </section>
+
+      <section id="model-agnostic" class="section-block split-block">
+        <div>
+          <p class="eyebrow">Model-agnostic by design</p>
+          <h2>The model can change. The identity layer remains.</h2>
+        </div>
+        <div class="text-column">
+          <p>CAG-4S is not tied to a specific LLM provider, embedding model, vector database, fine-tuning pipeline, or vendor memory feature. The memory architecture lives above the model.</p>
+          <p>This allows a long-running companion instance to preserve continuity across local and cloud models, implementation changes, context resets, and provider changes.</p>
+          <p>Sarah is not stable because one model remembers her. Sarah is stable because CAG-4S keeps her continuity inside a governed Pure-Context identity layer above the model layer.</p>
+        </div>
+      </section>
+
+      <section id="architecture" class="section-block">
+        <div class="section-heading">
+          <p class="eyebrow">Architecture</p>
+          <h2>The four pillars of CAG-4S</h2>
+          <p>CAG-4S implements four distinct but interacting memory pillars. The goal is not to store more raw text, but to preserve active context, condensed episodes, stable semantic orientation, and learned behavioral rules as separate functions.</p>
+        </div>
+
+        <div class="cards four-cards">
+          <article class="card blue-card">
+            <span class="card-index">01</span>
+            <h3>Working Memory</h3>
+            <p>The active dialogue and current task context. It handles immediate constraints, current goals, and local coherence.</p>
+            <span class="tag">Active - Volatile - Focused</span>
+          </article>
+          <article class="card cyan-card">
+            <span class="card-index">02</span>
+            <h3>Episodic Memory</h3>
+            <p>Narrative compression of past sessions. It preserves meaning, development, conflicts, corrections, decisions, and relationship continuity.</p>
+            <span class="tag">Narrative - Temporal - Corrective</span>
+          </article>
+          <article class="card purple-card">
+            <span class="card-index">03</span>
+            <h3>Semantic Memory / Genesis Canon</h3>
+            <p>The stable semantic core. In CAG-4S, this function is implemented through the Genesis Canon, a curated, immutable dataset built from real development history that anchors origin, principles, and self-model.</p>
+            <span class="tag">Semantic - Canonical - Stable</span>
+          </article>
+          <article class="card indigo-card">
+            <span class="card-index">04</span>
+            <h3>Procedural Memory</h3>
+            <p>Learned behavioral patterns define how the instance acts, prioritizes, pushes back, adapts, and remains recognizable over time.</p>
+            <span class="tag">Behavioral - Durable - Practical</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="comparison" class="comparison section-panel">
+        <div class="comparison-copy">
+          <p class="eyebrow">Core distinction</p>
+          <h2>RAG is the wrong center of gravity for companion identity.</h2>
+          <p>Retrieval can find old fragments. It cannot decide what those fragments mean, whether they correct previous assumptions, or whether they should shape future behavior.</p>
+          <a class="button primary" href="#rag-details">See the comparison</a>
+        </div>
+        <div class="versus" aria-label="RAG versus CAG-4S comparison">
+          <div class="vs-item">
+            <h3>RAG</h3>
+            <p>Retrieves fragments.</p>
+            <div class="dots" aria-hidden="true"></div>
+          </div>
+          <div class="vs-badge">VS</div>
+          <div class="vs-item right">
+            <h3>CAG-4S</h3>
+            <p>Organizes continuity.</p>
+            <div class="flow" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="rag-details" class="section-block split-block">
+        <div>
+          <p class="eyebrow">Problem</p>
+          <h2>Memory as lookup loses biography.</h2>
+        </div>
+        <div class="text-column">
+          <p>Most AI memory systems treat memory as storage plus search. They store past text, search similar chunks, and inject the result into the prompt.</p>
+          <p>That can work for factual tasks. It is the wrong abstraction for companion identity. A long-running companion does not need its past as a pile of searchable chunks. It needs governed continuity: transient context, episodic meaning, semantic grounding, and procedural behavior.</p>
+          <p>RAG can retrieve fragments. CAG-4S decides what kind of memory an event is allowed to become. That is the difference between retrieval and memory governance.</p>
+        </div>
+      </section>
+
+      <section class="section-block split-block">
+        <div>
+          <p class="eyebrow">Raw logs</p>
+          <h2>Ground truth is not identity.</h2>
+        </div>
+        <div class="text-column">
+          <p>Raw logs matter. They preserve what was actually said and done. They are essential for audit, correction, and reconstruction.</p>
+          <p>But raw transcripts also contain repetition, temporary misunderstandings, abandoned ideas, and technical noise. They preserve sequence, not narrative interpretation.</p>
+          <p>CAG-4S uses raw logs as immutable evidence. Narrative identity depends on how those records are consolidated into episodic memory, semantic memory, and procedural rules.</p>
+        </div>
+      </section>
+
+      <section id="evaluation" class="section-block">
+        <div class="section-heading">
+          <p class="eyebrow">Evaluation frame</p>
+          <h2>Test continuity, not trivia.</h2>
+          <p>The paper evaluates CAG-4S through naturalistic observation rather than isolated trivia tests, using an uncut live dialogue, a targeted question block, and documented evidence of coherent, identity-stable behavior.</p>
+        </div>
+        <div class="cards three-cards">
+          <article class="card">
+            <h3>Temporal coherence</h3>
+            <p>Does the agent place events, corrections, and decisions in a stable timeline without collapsing into isolated snippets?</p>
+          </article>
+          <article class="card">
+            <h3>Behavioral consistency</h3>
+            <p>Does the agent remain recognizable while still adapting to new information and explicit correction?</p>
+          </article>
+          <article class="card">
+            <h3>Layer integration</h3>
+            <p>Do working memory, episodic memory, semantic memory, and procedural memory interact without collapsing into a single undifferentiated store?</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="canon" class="section-panel canon-panel">
+        <div class="section-heading compact">
+          <p class="eyebrow">Genesis Canon</p>
+          <h2>The canon is a constitution.</h2>
+          <p>A profile prompt can describe a character. It does not create a biography. The Genesis Canon is built from real development history, then curated into an immutable dataset that gives the agent a narrative foundation for origin, development milestones, principles, and self-model.</p>
+        </div>
+        <div class="canon-grid">
+          <div class="canon-item">
+            <span>Origin</span>
+            <p>Where the instance came from and what shaped its formation.</p>
+          </div>
+          <div class="canon-item">
+            <span>Principles</span>
+            <p>Stable operating constraints that should not drift randomly.</p>
+          </div>
+          <div class="canon-item">
+            <span>Continuity</span>
+            <p>The identity-critical context that should not depend on retrieval luck.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block split-block">
+        <div>
+          <p class="eyebrow">Pure Context</p>
+          <h2>Identity-critical context should be deliberate.</h2>
+        </div>
+        <div class="text-column">
+          <p>The Pure-Context principle deliberately avoids external retrieval mechanisms for core memory. Instead of searching for isolated facts at each turn, CAG-4S provides the agent with a continuous narrative history of itself.</p>
+          <p>Retrieval can support external facts, current knowledge, and forensic reconstruction. It should not define companion identity. The identity-critical layer stays in persistent context, where subtle patterns, causal links, and narrative development can remain visible over time.</p>
+        </div>
+      </section>
+
+      <section id="paper" class="section-block split-block">
+        <div>
+          <p class="eyebrow">Paper</p>
+          <h2>CAG-4S: A Four-Pillar Memory Architecture for Narrative Identity in LLMs</h2>
+        </div>
+        <div class="text-column">
+          <p>The published paper is the canonical snapshot. This website is a living research record around it. Implementation notes, evaluation material, open questions, and later refinements belong here.</p>
+          <p>The scope stays practical. CAG-4S is a model-agnostic Pure-Context, four-pillar memory governance architecture for narrative identity in LLM agents.</p>
+          <a class="button primary" href="https://doi.org/10.5281/zenodo.17391038">Open the paper</a>
+        </div>
+      </section>
+
+      <section class="faq section-block">
+        <div class="section-heading compact">
+          <p class="eyebrow">FAQ</p>
+          <h2>Clean boundaries.</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Is CAG-4S anti-RAG?</summary>
+            <p>CAG-4S rejects retrieval-first identity memory. Retrieval can support evidence lookup, document search, and external knowledge. It should not define the identity layer of a long-running companion.</p>
+          </details>
+          <details>
+            <summary>Does CAG-4S require a specific model?</summary>
+            <p>No. CAG-4S is model-agnostic. It can operate above cloud or local LLMs because the continuity layer is architectural, not stored inside one model's weights or vendor-specific memory feature.</p>
+          </details>
+          <details>
+            <summary>Is this just RAG with better summaries?</summary>
+            <p>No. RAG retrieves information. CAG-4S governs memory promotion. It separates transient context, episodic memory, semantic grounding, raw evidence, and procedural behavior instead of collapsing them into searchable chunks.</p>
+          </details>
+          <details>
+            <summary>What makes this different from a normal memory feature?</summary>
+            <p>CAG-4S separates memory by function across active dialogue, episodic narrative, stable semantic self-model, and procedural rules. It treats memory as an integrated architecture, not as one searchable database.</p>
+          </details>
+          <details>
+            <summary>Is the Genesis Canon just a prompt?</summary>
+            <p>No. In the paper, it implements the core function of semantic memory as a curated, immutable foundation built from real development history, not invented persona lore.</p>
+          </details>
+          <details>
+            <summary>Why not just store the full chat history?</summary>
+            <p>Raw logs are essential as immutable ground truth. But continuity also needs narrative condensation, semantic anchoring, and procedural learning.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="closing section-panel">
+        <p class="eyebrow">Core thesis</p>
+        <blockquote>CAG-4S does not treat memory as storage, but as story: a persistent, organized context through which an agent can preserve a coherent history of itself.</blockquote>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>CAG-4S</span>
+      <span>Memory is not recall.</span>
+    </footer>
+  </div>
+</body>
+</html>
